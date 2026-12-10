@@ -21,7 +21,7 @@ permissions: {}
 
 jobs:
   test:
-    uses: ./.github/workflows/test.yml
+    uses: $/.github/workflows/test.yml
     permissions:
       contents: read
   # Django reads compiled message catalogs (.mo), which aren't kept in git.
