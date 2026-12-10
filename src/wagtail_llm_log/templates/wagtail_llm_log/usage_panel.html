@@ -1,0 +1,8 @@
+{# Wagtail's own swap controller fetches the figures again each time a tab on this screen is opened. #}
+<div id="llm-usage"
+     data-controller="w-swap"
+     data-w-swap-src-value="{{ refresh_url }}"
+     data-w-swap-target-value="#llm-usage"
+     data-action="w-tabs:selected@document->w-swap#replace">
+    {% include "wagtail_llm_log/usage.html" %}
+</div>

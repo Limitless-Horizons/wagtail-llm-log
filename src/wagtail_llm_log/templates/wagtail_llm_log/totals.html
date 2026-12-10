@@ -1,0 +1,7 @@
+{% load i18n wagtailadmin_tags %}
+<dl class="w-flex w-gap-8 w-flex-wrap">
+    <div><dt class="w-label-3">{% translate "Calls" %}</dt><dd class="w-m-0">{{ totals.calls|intcomma }}</dd></div>
+    <div><dt class="w-label-3">{% translate "Seconds" %}</dt><dd class="w-m-0">{{ totals.seconds|floatformat:1 }}</dd></div>
+    <div><dt class="w-label-3">{% translate "Tokens in" %}</dt><dd class="w-m-0">{{ totals.tokens_in|intcomma }}</dd></div>
+    <div><dt class="w-label-3">{% translate "Tokens out" %}</dt><dd class="w-m-0">{{ totals.tokens_out|intcomma }}</dd></div>
+</dl>

@@ -1,0 +1,5 @@
+{% load i18n %}
+{% include "wagtail_llm_log/totals.html" %}
+{% if report_url and totals.calls %}
+    <p class="w-mt-4"><a href="{{ report_url }}">{% translate "See each call" %}</a></p>
+{% endif %}

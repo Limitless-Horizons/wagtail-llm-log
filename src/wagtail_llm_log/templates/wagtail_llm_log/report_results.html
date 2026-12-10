@@ -1,0 +1,18 @@
+{% extends "wagtailadmin/reports/base_report_results.html" %}
+{% load wagtailadmin_tags %}
+
+{% block before_results %}
+    {{ block.super }}
+    {% if object_list %}
+        <div class="nice-padding w-mb-4">
+            {% include "wagtail_llm_log/totals.html" %}
+        </div>
+    {% endif %}
+{% endblock %}
+
+{% block results %}
+    {# Twelve columns: on a narrow screen the table scrolls sideways. #}
+    <div class="w-overflow-x-auto">
+        {% component table %}
+    </div>
+{% endblock %}

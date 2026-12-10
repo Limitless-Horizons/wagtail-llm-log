@@ -1,0 +1,137 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 18:40+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+#: src/wagtail_llm_log/account.py:9 src/wagtail_llm_log/account.py:16
+#: src/wagtail_llm_log/panels.py:49
+msgid "LLM usage"
+msgstr ""
+
+#: src/wagtail_llm_log/apps.py:7 src/wagtail_llm_log/models.py:51
+msgid "LLM log"
+msgstr ""
+
+#: src/wagtail_llm_log/models.py:31
+msgid "called"
+msgstr ""
+
+#: src/wagtail_llm_log/models.py:32
+msgid "answered"
+msgstr ""
+
+#: src/wagtail_llm_log/models.py:37
+msgid "user"
+msgstr ""
+
+#: src/wagtail_llm_log/models.py:44 src/wagtail_llm_log/views.py:85
+#: src/wagtail_llm_log/views.py:110
+msgid "URL"
+msgstr ""
+
+#: src/wagtail_llm_log/models.py:52 src/wagtail_llm_log/views.py:73
+msgid "LLM logs"
+msgstr ""
+
+#: src/wagtail_llm_log/models.py:65
+#, python-format
+msgid "Failed: %(error)s"
+msgstr ""
+
+#: src/wagtail_llm_log/models.py:65 src/wagtail_llm_log/views.py:45
+#: src/wagtail_llm_log/views.py:77 src/wagtail_llm_log/views.py:106
+msgid "Answered"
+msgstr ""
+
+#: src/wagtail_llm_log/models.py:71
+msgid "keep LLM logs for"
+msgstr ""
+
+#: src/wagtail_llm_log/models.py:74
+msgid ""
+"Days an LLM log is kept; 0 keeps logs forever. Older logs are deleted when "
+"the expire_llm_logs command runs, so schedule it to run daily."
+msgstr ""
+
+#: src/wagtail_llm_log/models.py:82
+msgid "LLM logging"
+msgstr ""
+
+#: src/wagtail_llm_log/templates/wagtail_llm_log/totals.html:3
+msgid "Calls"
+msgstr ""
+
+#: src/wagtail_llm_log/templates/wagtail_llm_log/totals.html:4
+#: src/wagtail_llm_log/views.py:83
+msgid "Seconds"
+msgstr ""
+
+#: src/wagtail_llm_log/templates/wagtail_llm_log/totals.html:5
+#: src/wagtail_llm_log/views.py:81 src/wagtail_llm_log/views.py:108
+msgid "Tokens in"
+msgstr ""
+
+#: src/wagtail_llm_log/templates/wagtail_llm_log/totals.html:6
+#: src/wagtail_llm_log/views.py:82 src/wagtail_llm_log/views.py:109
+msgid "Tokens out"
+msgstr ""
+
+#: src/wagtail_llm_log/templates/wagtail_llm_log/usage.html:4
+msgid "See each call"
+msgstr ""
+
+#: src/wagtail_llm_log/views.py:38
+msgid "Date"
+msgstr ""
+
+#: src/wagtail_llm_log/views.py:39 src/wagtail_llm_log/views.py:78
+#: src/wagtail_llm_log/views.py:107
+msgid "User"
+msgstr ""
+
+#: src/wagtail_llm_log/views.py:40 src/wagtail_llm_log/views.py:86
+#: src/wagtail_llm_log/views.py:111
+msgid "Page"
+msgstr ""
+
+#: src/wagtail_llm_log/views.py:41 src/wagtail_llm_log/views.py:87
+msgid "Feature"
+msgstr ""
+
+#: src/wagtail_llm_log/views.py:42 src/wagtail_llm_log/views.py:79
+msgid "Provider"
+msgstr ""
+
+#: src/wagtail_llm_log/views.py:43 src/wagtail_llm_log/views.py:80
+msgid "Model"
+msgstr ""
+
+#: src/wagtail_llm_log/views.py:45 src/wagtail_llm_log/views.py:84
+msgid "Outcome"
+msgstr ""
+
+#: src/wagtail_llm_log/views.py:45
+msgid "Failed"
+msgstr ""
+
+#: src/wagtail_llm_log/views.py:66 src/wagtail_llm_log/wagtail_hooks.py:34
+msgid "LLM calls"
+msgstr ""
+
+#: src/wagtail_llm_log/views.py:76 src/wagtail_llm_log/views.py:105
+msgid "Called"
+msgstr ""
